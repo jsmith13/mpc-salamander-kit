@@ -1,0 +1,13 @@
+/build/
+/dist/
+/skins/
+/Content/
+/.venv/
+__pycache__/
+*.py[cod]
+*.log
+*-report-*.txt
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

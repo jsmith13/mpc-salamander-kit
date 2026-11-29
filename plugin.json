@@ -1,0 +1,17 @@
+{
+  "name": "Salamander Kit",
+  "manufacturer": "jsmith13",
+  "version": "1.9.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "JvlY",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/salamander-kit-arm32.so",
+  "file64": "VST/salamander-kit-arm64.so",
+  "description": "Evolving acoustic drum humanization, separate splash/china and seven semi-open hat choices.",
+  "author": "jsmith13",
+  "url": "",
+  "license": "MIT (code); CC BY-SA 3.0 (samples)"
+}

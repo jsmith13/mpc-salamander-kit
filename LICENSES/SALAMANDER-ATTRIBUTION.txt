@@ -1,0 +1,17 @@
+Salamander Drumkit by Alexander Holm
+Source: https://archive.org/details/SalamanderDrumkit
+License: Creative Commons Attribution-ShareAlike 3.0 Unported
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Adapted for Salamander Kit by jsmith13: subset selected, onset/tail silence
+trimmed, short boundary fades applied, converted to 16-bit PCM.
+Kick, snare, toms and cowbell downmixed to mono by averaging left/right channels.
+Each mono recording peak-matched to its original post-trim/fade stereo peak;
+per-recording compensation is recorded in preparation.json.
+Hats and cymbals retain stereo. Original bank counts and tails unchanged.
+Additional selectable kick/snare/side-stick/hat/ride/crash/china/splash/cowbell banks
+use original SFZ velocity boundaries and layer gains, up to eight hits per layer.
+Foot-close and foot-stomp are separate choices, each extended to velocity 1-127.
+Malformed multi-event kick_OH_P_1.wav omitted; soft kicks use P_2-P_9.
+No common full-scale normalization or sample-rate conversion. This adapted sample
+library remains CC BY-SA 3.0. Plugin code is separately MIT licensed.

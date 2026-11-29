@@ -1,0 +1,34 @@
+diff --git a/framework/mpc_plugin.h b/framework/mpc_plugin.h
+index dbf239b..ae1b5aa 100644
+--- a/framework/mpc_plugin.h
++++ b/framework/mpc_plugin.h
+@@ -353,6 +353,7 @@ public:
+     virtual void parameterChanged(int index, float plainValue) { (void)index; (void)plainValue; }
+     // Optional: extra state beyond parameters (sequencer patterns, sample data...).
+     virtual void saveExtraState(std::vector<uint8_t>& out) { (void)out; }
++    // Called even for a valid empty extension, so older states can restore extra-state defaults.
+     virtual void loadExtraState(const uint8_t* data, size_t size) { (void)data; (void)size; }
+     // Optional: custom value text. Return false to use the default formatting.
+     virtual bool formatValue(int index, float plainValue, std::string& out) { (void)index; (void)plainValue; (void)out; return false; }
+@@ -538,7 +539,7 @@ public:
+             }
+         }
+         uint32_t extraLen = 0;
+-        if (getU32(extraLen) && pos + extraLen <= size && extraLen > 0) loadExtraState(data + pos, extraLen);
++        if (getU32(extraLen) && pos + extraLen <= size) loadExtraState(data + pos, extraLen);
+         stateLoadPending_.store(true, std::memory_order_release);
+         return true;
+     }
+@@ -701,6 +702,12 @@ inline VstIntPtr dispatcher(AEffect* e, VstInt32 opcode, VstInt32 index, VstIntP
+             if (pr.kind == Param::Kind::Bool) pp->flags |= kVstParameterIsSwitch;
+             if (pr.kind == Param::Kind::Int || pr.kind == Param::Kind::Choice)
+             { pp->flags |= kVstParameterUsesIntegerMinMax | kVstParameterUsesIntStep; pp->minInteger = (VstInt32)pr.min; pp->maxInteger = (VstInt32)pr.max; pp->stepInteger = 1; pp->largeStepInteger = 1; }
++            if ((pr.kind == Param::Kind::Int || pr.kind == Param::Kind::Choice ||
++                 pr.kind == Param::Kind::Bool) && pr.max > pr.min)
++            {
++                pp->flags |= kVstParameterUsesFloatStep;
++                pp->stepFloat = pp->smallStepFloat = pp->largeStepFloat = 1.0f / (pr.max - pr.min);
++            }
+             return 1;
+         }
+ 

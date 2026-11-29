@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.wav binary
+*.zip binary
+LICENSES/SALAMANDER-LICENSE.txt -whitespace
+patches/*.patch -whitespace
