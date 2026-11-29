@@ -1,7 +1,9 @@
 # Salamander Kit
 
 A compact, velocity-layered acoustic drum instrument for Akai MPC standalone,
-built with the [inMusic MPC Plugin Builder SDK](https://github.com/inmusic-software/mpc-plugin-builder-sdk).
+built with the [inMusic MPC Plugin Builder SDK](https://github.com/inmusic-software/mpc-plugin-builder-sdk)
+and samples from [Salamander Drumkit](https://archive.org/details/SalamanderDrumkit)
+by **Alexander Holm**, licensed under **CC BY-SA 3.0**.
 It humanizes a programmed or recorded groove without changing the MIDI notes.
 
 ## Features
