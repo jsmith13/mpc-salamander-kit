@@ -162,7 +162,7 @@ public:
         info.name = "Salamander Kit";
         info.vendor = "jsmith13";
         info.uniqueId = MPC_FOURCC('J', 'v', 'l', 'Y');
-        info.version = 1900;
+        info.version = 1000;
         info.isInstrument = true;
         info.numInputs = 0;
         info.numOutputs = 2;

@@ -6,6 +6,10 @@ up to eight distinct recordings per velocity layer, 48 overlapping one-shot
 voices and articulation-aware hi-hat damping. It is a Plugin Program, not a Drum
 Program or MIDI effect. The output is one stereo mix.
 
+**1.0.0 is the first official release**, based on development build 1.9.0.
+Earlier version numbers below describe development history, not official releases.
+The renumbering does not change the sounds, controls or saved-state compatibility.
+
 ## Playing
 
 Factory presets use thirteen independent note assignments across the first

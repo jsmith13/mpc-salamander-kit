@@ -16,7 +16,8 @@ It humanizes a programmed or recorded groove without changing the MIDI notes.
 - Seven factory presets, evolving or repeatable seeded playback, and editable notes.
 - PCM16 sample buffers, mono non-cymbals and selected-bank-only loading.
 
-The current release is **1.9.0**. It has been used successfully on an MPC One+.
+The first official release is **1.0.0**, based on development build 1.9.0.
+The instrument has been used successfully on an MPC One+.
 Tight uses about **111.8 MiB** of sample buffers; actual device memory/CPU usage
 depends on the kit and host. This is a **Plugin Program**, not a native Drum
 Program or MIDI effect. It outputs one stereo mix and does not generate fills.
